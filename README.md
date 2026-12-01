@@ -6,7 +6,7 @@ It is updated automatically. Each entry links to the team's own repository.
 ## Projects
 
 <!-- INDEX:START -->
-_12 public projects tagged `umr168-pcc`._
+_11 public projects tagged `umr168-pcc`._
 
 | Project | Team | Description | Language | Last update |
 |---|---|---|---|---|
@@ -21,7 +21,6 @@ _12 public projects tagged `umr168-pcc`._
 | [Helal-et-al.-2026-Cell-Reports-Medicine](https://github.com/mmbm-ipgg/Helal-et-al.-2026-Cell-Reports-Medicine) | [mmbm-ipgg](https://github.com/mmbm-ipgg) | Here the data and code associated to the paper : Helal et al. 2026 Cell Reports Medicine | R | 2026-07-31 |
 | [Pinon-et-al-2026-STAR-protocol](https://github.com/mmbm-ipgg/Pinon-et-al-2026-STAR-protocol) | [mmbm-ipgg](https://github.com/mmbm-ipgg) |  | ImageJ Macro | 2026-11-10 |
 | [Donada2025](https://github.com/tizianatocci/Donada2025) | [tizianatocci](https://github.com/tizianatocci) | Transcriptomics analysis for article Donada et al. 2025 | R | 2026-04-01 |
-| [test](https://github.com/tizianatocci/test) | [tizianatocci](https://github.com/tizianatocci) | Test repo | Python | 2026-10-16 |
 <!-- INDEX:END -->
 
 ## How to add your project
